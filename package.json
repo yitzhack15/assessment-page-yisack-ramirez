@@ -7,10 +7,15 @@
 		"dev": "vite",
 		"build": "vite build",
 		"lint": "eslint .",
-		"preview": "vite preview"
+		"preview": "vite preview", 
+		"create-component": "node scripts/create-component.js",
+		"create-story": "node scripts/create-story.js",
+		"upload-asset": "node scripts/upload-asset.js"
 	},
 	"dependencies": {
 		"@storyblok/react": "^5.0.0",
+		"dotenv": "^17.4.2",
+		"form-data": "^4.0.5",
 		"react": "^19.1.0",
 		"react-dom": "^19.1.0",
 		"react-router": "^7.6.0"
