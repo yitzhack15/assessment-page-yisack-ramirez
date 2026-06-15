@@ -13,7 +13,7 @@
 		"upload-asset": "node scripts/upload-asset.js"
 	},
 	"dependencies": {
-		"@storyblok/react": "^5.0.0",
+		"@storyblok/react": "^6.1.11",
 		"dotenv": "^17.4.2",
 		"form-data": "^4.0.5",
 		"react": "^19.1.0",
